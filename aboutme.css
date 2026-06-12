@@ -1,0 +1,685 @@
+* {box-sizing: border-box;}
+
+.contenedor{
+    width: 1920px;
+    height:auto ;
+    margin: 0 auto;
+}
+
+.cabecera{
+    width: 100%;
+    height:156px ;
+    border: solid black 5px;
+    padding: 20px;
+    display: flex; flex-flow: row wrap; justify-content: space-between;
+}
+
+.cabecera h1{
+    font-family: helvetica;
+    font-size: 60px;
+}
+
+.cabecera ul{
+     width: 55%;
+    height:156px ;
+    font-family: helvetica;
+    list-style-type: none;
+    display: flex; flex-flow: row wrap; justify-content: space-between;
+    margin-top: 50px; margin-right: 30px;
+}
+
+.cabecera ul li{
+    color: black;
+    text-align: center;
+}
+
+.cabecera ul li a{
+    color: #ddb0cf;
+    text-decoration: none;
+    border: black solid 5px; border-radius: 20px;
+    padding: 5px;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.menu-movil{
+    width: 30px;
+    height: 20px;
+    margin: 30px 10%;
+    position: absolute;
+    top: 30px;
+    left: 70%;
+    cursor: pointer;
+    display: none; flex-direction: column;
+    justify-content: space-between;
+   
+}
+
+.menu-movil span{ 
+    height: 3px;
+    background-color: #ddb0cf;
+    border-radius: 2px;
+}
+
+.main{
+    width:100% ;
+    height: 2200px;
+}
+
+.aboutme{
+    width: 100%;
+    height: 110px;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.aboutme p{
+    color: #ddb0cf;
+    font-size: 60px;
+    margin-top: 0;padding-top: 20px;
+    text-align: center;
+}
+
+.titulo{
+    width:100%;
+    height: 169px;
+}
+.titulo h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 48px;
+    padding-top: 15px;
+    display: flex; flex-flow: row wrap; justify-content: center;
+}
+
+.titulillo1{
+    width:709px;
+    height: 350px;
+    float: left;
+}
+
+.titulillo1 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25pt;
+    font-weight: 700;
+    padding-top: 40px; padding-left: 180px;
+}
+
+.texto1{
+    width: 1200px;
+    height: 350px;
+    float: right;
+}
+
+.texto1 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25pt;
+    text-align: right;          
+    max-width: 900px; 
+    padding-top: 40px; padding-left: 100px; margin-left: 90px;
+
+}
+
+.texto2{
+    width: 1000px;
+    height: 600px;
+    float: left;
+}
+
+.texto2 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25pt;         
+    max-width: 900px; 
+    padding-top: 40px; padding-left: 100px;
+}
+
+.foto{
+    width: 910px;
+    height: 600px;
+    float: right;
+    padding-left: 140px;
+}
+
+.skills{
+    width: 100%;
+    height:500px;
+}
+
+.skills p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25pt;
+    font-weight: 700;
+    margin-top: 1000px;  padding-left: 180px;
+
+}
+
+.skills img{
+  display: block;
+  margin: 0 auto;
+}
+
+.footer{
+    width: 100%;
+    height: 700px;
+}
+
+.contactme{ 
+    width: 100%;
+    height: 110px;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contactme p{
+    color: #ddb0cf;
+    font-size: 60px;
+    margin-top: 0;padding-top: 20px;
+    text-align: center;}
+
+.mail{
+    height: 100px;
+    background-color:rgba(221, 176, 207, 0.522) ;
+}
+
+.mail p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-top: 0px; padding-top: 20px; padding-left: 70px;
+}
+
+.mail a{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-top: 0px; padding-top: 20px; padding-left: 70px;
+    color: black;
+}
+
+.mail img{
+    float: right;
+    padding-right: 40px; margin-top: -25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE 1280******************/
+/*************************************************/
+@media only screen and  (max-width: 1280px){
+.contenedor{
+    width: 100%;
+}
+
+.cabecera h1{
+    font-size: 50px;
+}
+
+.cabecera ul{
+    width: 70%;
+}
+.main{
+    height: 1950px;
+}
+.aboutme p{
+    font-size: 50px;
+}
+
+.titulo h2{
+    font-size: 48px;
+}
+
+.titulillo1{
+    width:100%;
+    margin-bottom: -200px; 
+    margin-top: -70px; margin-left: -90px;
+}
+
+
+.texto1 p{
+    padding-top: 10px; padding-left: 100px; margin-left: 200px;
+
+}
+
+.texto2{
+    width: 60%;
+    margin-top: -60px;
+}
+
+
+.foto{
+    width: 40%;
+}
+
+.foto img{
+    width: 100%;
+}
+
+
+.skills p{
+    margin-top: 500px; 
+    margin-left: -90px;
+
+}
+
+.skills img{
+    margin-top: -30px;
+}
+
+.contactme p{
+    font-size: 40px;}
+
+}
+
+
+
+
+
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE 1024******************/
+/*************************************************/
+
+@media only screen and  (max-width: 1024px) {
+.cabecera ul li a{
+    font-size: 22px;
+}
+
+.main{
+    height: 1600px;
+}
+
+.aboutme{
+    height: 90px;
+}
+
+.aboutme p{
+    font-size: 40px;
+}
+
+.titulo h2{
+    font-size: 40px;
+}
+
+.titulillo1{
+    width:100%;
+    margin-bottom: -220px; 
+}
+
+.texto1{
+    width: 90%;
+    margin-right: 5%;
+}
+
+.texto1 p{
+    font-size: 27px;
+}
+
+.texto2{
+    width: 60%;
+    margin-top: -100px;
+    height: auto;
+}
+
+.texto2 p{
+    font-size: 27px;
+}
+
+.foto{
+    height: auto;
+}
+
+.skills p{
+    padding-top: 100px;
+    margin-top: 700px; 
+    margin-left: -90px;
+
+}
+
+.contactme{
+    height: 80px;
+}
+
+.contactme p{
+    font-size: 33px;}
+
+.mail img{
+    width: 15%;
+}
+}
+
+
+
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE TABLET******************/
+/*************************************************/
+@media only screen and (max-width: 768px) {
+.cabecera h1{
+    margin-top: 30px;
+    font-size: 35px;
+}
+
+.cabecera ul{
+     width: 70%;
+     margin-right: 1%; margin-top: 40px;
+}
+
+    .cabecera ul li a{
+    font-size: 15px;
+}
+
+.main{
+    height: 1250px;
+}
+
+.aboutme{
+    height: 80px;
+}
+
+.aboutme p{
+    font-size: 30px;
+}
+
+.titulo{
+    height: auto;
+}
+
+.titulo h2{
+    font-size: 30px;
+}
+
+.titulillo1{
+    margin-bottom: -420px; 
+    font-size: 20px;
+}
+
+.titulillo1 p{
+    margin-left: -50px;
+}
+
+.texto1{
+    width: 110%;
+}
+
+.texto1 p{
+    font-size: 25px;
+}
+
+.texto2{
+    width: 60%;
+    margin-top: -150px;
+}
+
+.texto2 p{
+    font-size: 25px;
+    margin-left: -50px;
+}
+
+.foto{
+    width: 30%;
+    padding-left: 5%;
+    margin-right: 7%;
+
+}
+.foto img{
+    width: 110%;
+}
+
+.skills p{
+    padding-top: 80px;
+    margin-top: 600px; 
+    margin-left: -100px;
+
+}
+
+.contactme{
+    height: 70px;
+}
+
+.contactme p{
+    font-size: 25px;}
+
+.mail p{
+    margin-left: -40px;
+}
+.mail a{
+    margin-left: -40px;
+}
+
+.mail img{
+    margin-top: 2px;
+    width: 20%;
+}
+}
+
+
+
+
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE 480******************/
+/*************************************************/
+@media only screen and (max-width: 480px) {
+    .cabecera{ height: auto;}
+
+   .cabecera h1{
+    margin-top: 30px;
+    font-size: 30px;
+}
+
+.cabecera ul{
+    width: 100%;
+    height: auto;
+   display: none;
+   margin-top: 10px;
+}
+
+.cabecera ul li a{
+    color: #ddb0cf;
+    text-decoration: none;
+    border: black solid 3px; border-radius: 20px;
+    padding: 5px;
+    font-size: 12px;
+    font-weight: 900;
+}
+.menu-movil{
+    display: flex;
+   
+}
+.menu-movil:hover ~ .cabecera ul {
+    display: flex;
+
+}
+.menu-movil:hover ~ .cabecera  {
+   height: auto;
+
+}
+
+
+.main{
+    height: 800px;
+}
+
+.aboutme{
+    height: 60px;
+}
+
+.aboutme p{
+    font-size: 19px;
+}
+
+
+.titulo h2{
+    font-size: 20px;
+}
+
+.titulillo1{
+    margin-top: 10px;
+}
+
+.titulillo1 p{
+    margin-left: -50px;
+    font-size: 20px;
+}
+
+.texto1{
+    width: 120%;
+}
+
+.texto1 p{
+    font-size: 15px;
+}
+
+.texto2{
+    width: 60%;
+    margin-top: -230px;
+}
+
+.texto2 p{
+    font-size: 15px;
+    margin-left: -70px;
+}
+
+.foto{
+    margin-top: -140px;
+
+}
+
+.skills p{
+    padding-top: 30px;
+    margin-top: 400px; 
+    margin-bottom:30px ;
+    font-size: 20px;
+
+}
+
+.contactme{
+    height: 60px;
+}
+
+.contactme p{
+    font-size: 15px;}
+
+.mail p{
+    font-size: 15px;
+    margin-left: -40px;
+}
+.mail a{
+    font-size: 15px;
+    margin-left: -40px;
+}
+
+.mail img{
+    margin-top: -7px;
+    width: 30%;
+}
+
+}
+
+
+
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE 360******************/
+/*************************************************/
+@media only screen and (max-width: 360px){
+      .cabecera{ height: auto;
+    padding-bottom: 0px;}
+
+
+.cabecera ul li{
+    margin-bottom: 20px;
+}
+
+.cabecera ul li a{
+    border: black solid 3px; border-radius: 20px;
+    
+}
+
+.main{
+    height: 700px;
+}
+
+
+.aboutme p{
+    font-size: 13px;
+}
+
+.titulo h2{
+    font-size: 18px;
+}
+
+.titulillo1{
+    margin-top: 10px;
+}
+
+.titulillo1 p{
+    margin-left: -50px;
+    font-size: 15px;
+}
+
+.texto1{
+    width: 140%;
+}
+
+.texto1 p{
+    font-size: 12px;
+}
+
+.texto2 p{
+    font-size: 12px;
+    margin-left: -70px;
+}
+
+.skills p{
+    padding-top: 0px;
+    font-size: 15px;
+
+}
+
+.contactme{
+    height: 40px;
+}
+
+.contactme p{
+    font-size: 10px;}
+
+.mail p{
+    font-size: 10px;
+}
+.mail a{
+    font-size: 10px;
+}
+
+.mail img{
+    margin-top: 1px;
+    width: 30%;
+} 
+}

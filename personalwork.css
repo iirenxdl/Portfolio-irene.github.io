@@ -1,0 +1,889 @@
+* {box-sizing: border-box;}
+.limpiar{clear:both;}
+
+.contenedor{
+    width: 1920px;
+    height:auto ;
+    margin: 0 auto;
+}
+
+.cabecera{
+    width: 100%;
+    height:156px ;
+    border: solid black 5px;
+    padding: 20px;
+    display: flex; flex-flow: row wrap; justify-content: space-between;
+}
+
+.cabecera h1{
+    font-family: helvetica;
+    font-size: 60px;
+}
+
+.cabecera ul{
+    width: 55%;
+    height:156px ;
+    font-family: helvetica;
+    list-style-type: none;
+     display: flex;
+    justify-content: space-between;
+    margin-top: 50px; margin-right: 30px;
+}
+
+
+.cabecera ul li{
+    color: black;
+    text-align: center;
+    position: relative;
+    width: auto;
+}
+
+.cabecera ul li a{
+    color: #ddb0cf;
+    text-decoration: none;
+    border: black solid 5px; border-radius: 20px;
+    padding: 10px 15px;
+	display: block;
+	transition: 0.2s;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.menu-movil{
+    width: 30px;
+    height: 20px;
+    margin: 30px 10%;
+    position: absolute;
+    top: 30px;
+    left: 70%;
+    cursor: pointer;
+    display: none; flex-direction: column;
+    justify-content: space-between;
+   
+}
+
+.menu-movil span{ 
+    height: 3px;
+    background-color: #ddb0cf;
+    border-radius: 2px;
+}
+
+.main{
+    width:100% ;
+    height: auto;
+}
+
+.work{
+    width: 100%;
+    height: 110px;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.work p{
+    color: #ddb0cf;
+    font-size: 60px;
+    margin-top: 0;padding-top: 20px;
+    text-align: center;
+}
+
+.texto{
+    width:90%;
+    height: 169px;
+    margin-left: 80px; margin-bottom: 70px;
+}
+.texto{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 48px;
+    padding-top: 100px;
+    display: flex; flex-flow: row wrap; justify-content:space-between;
+}
+
+.gallery {
+  width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+.slides {
+  position: relative;
+}
+
+.slide {
+  width: 100%;
+  display: none;
+  border: 8px solid #666;
+}
+
+#s1:checked ~ .slides img:nth-child(1),
+#s2:checked ~ .slides img:nth-child(2),
+#s3:checked ~ .slides img:nth-child(3),
+#s4:checked ~ .slides img:nth-child(4),
+#s5:checked ~ .slides img:nth-child(5),
+#s6:checked ~ .slides img:nth-child(6)
+
+
+{
+  display: block;
+}
+
+.dots {
+  margin-top: 10px;
+}
+
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 5px;
+  background-color: #ccc;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+#s1:checked ~ .dots label:nth-child(1),
+#s2:checked ~ .dots label:nth-child(2),
+#s3:checked ~ .dots label:nth-child(3),
+#s4:checked ~ .dots label:nth-child(4),
+#s5:checked ~ .slides img:nth-child(5),
+#s6:checked ~ .slides img:nth-child(6) {
+  background-color: #ddb0cf;
+}
+
+.separador {
+  width: 90%;       
+  background-color: black;
+  margin-top: 200px;  margin-left: 90px;    
+  border: solid black 5px; border-radius: 50px;
+}
+
+.entrada{
+    width: 100%;
+    height: auto;
+}
+.foto{
+    width:1207px;
+    height: 650px;
+    float: left;
+}
+
+.foto img{
+    margin-top: 100px; margin-left: 50px;
+}
+
+.descripcion{
+    width:705px;
+    height: 650px;
+    float: right;
+}
+
+.descripcion p{ 
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28pt;
+    text-align: left;          
+    max-width: 900px; 
+    padding-top: 40px; 
+    margin-right: 90px; margin-top: 100px; padding-right: 70px; margin-left: 20px;
+}
+
+.linea{
+  width: 90%;       
+  background-color: black;
+  margin-top: 650px;
+  margin-left: 90px;    
+  border: solid black 5px; border-radius: 50px;
+}
+
+.texto02{
+    width:764px;
+    height: 860px;
+    float: left;
+}
+
+.texto02 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28pt;
+    text-align: left;          
+    max-width: 900px; 
+    padding-top: 40px;
+    margin-top: 80px; 
+    margin-left: 140px;}
+
+.fotozine{
+    width:1148px;
+    height: 860px;
+    float: right;
+}
+
+.fotozine img{
+    margin-top: -100px; margin-left: 100px;
+    transform: rotate(20deg);
+}
+
+
+.footer{
+    width: 100%;
+    height: 400px;
+}
+
+.contactme{ 
+    width: 100%;
+    height: 110px;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top:0px;
+}
+
+.contactme p{
+    color: #ddb0cf;
+    font-size: 60px;
+    margin-top: 0;padding-top: 20px;
+    text-align: center;
+}
+
+.mail{
+    height: auto;
+    padding-top: 30px; padding-bottom: 30px;
+    background-color:rgba(221, 176, 207, 0.522) ;
+}
+
+.mail p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-top: 0px; padding-left: 70px; 
+}
+
+.mail a{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-top: 0px; padding-left: 70px; 
+    color: black;
+}
+
+.mail img{
+    float: right;
+    padding-right: 40px; margin-top: -25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE 1280******************/
+/*************************************************/
+@media only screen and  (max-width: 1280px){
+.contenedor{
+    width: 100%;
+}
+
+.cabecera{
+    height:130px ;
+}
+
+.cabecera h1{
+    font-size: 50px;
+    margin-top: 20px;
+}
+
+.cabecera ul{
+    width: 60%;
+    margin-top: 20px; 
+}
+
+
+.cabecera ul li a{
+    font-size: 20px;
+}
+
+
+.work{
+    width: 100%;
+    height: 90px;
+}
+
+.work p{
+    font-size: 40px;
+}
+
+.texto{
+    width:90%;
+}
+.texto{
+    font-size: 40px;
+    padding-top: 80px;
+}
+
+.separador {
+  margin-top: 90px; 
+}
+
+.entrada{
+    width: 100%;
+    height: auto;
+}
+
+.foto{
+    width:60%;
+    height: 650px;
+}
+
+.descripcion{
+    width:40%;
+}
+
+.descripcion p{ 
+    font-size: 20pt;
+    margin-top: 60px; 
+}
+
+.linea{
+  margin-top: 490px; 
+}
+
+.texto02{
+    width:40%;
+    height: auto;
+}
+
+.texto02 p{
+    font-size: 20pt;
+    padding-top: 0px;
+    margin-top: -40px; 
+}
+
+.fotozine{
+    width:60%;
+    height: auto;
+}
+
+
+.footer{
+    width: 100%;
+    height: auto;
+}
+
+
+.contactme p{
+    font-size: 40px;
+    margin-top: 0;padding-top: 0px;
+    line-height: 100px;
+}
+
+.mail{
+    height: auto;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE 1024******************/
+/*************************************************/
+@media only screen and  (max-width: 1280px){
+
+.cabecera h1{
+    font-size: 45px;
+}
+
+.cabecera ul li a{
+    font-size: 15px;
+}
+
+.work p{
+    font-size: 33px;
+}
+
+.texto{
+    margin-left: 40px;
+}
+
+.texto{
+    font-size: 30px;
+    padding-top: 70px;
+}
+
+.gallery {
+  width: 500px;
+  margin-top: -70px;}
+
+.foto{
+    width:60%;
+    height: 650px;
+}
+
+.descripcion{
+    width:40%;
+}
+
+.descripcion p{ 
+    font-size: 15pt;
+}
+
+.linea{
+  margin-top: 420px; 
+}
+
+.texto02{
+    width:40%;
+    height: auto;
+    margin-top: -120px;
+}
+
+.texto02 p{
+    font-size: 15pt;
+    padding-top: 0px;
+    margin-top: -40px; 
+}
+
+.fotozine{
+    width:60%;
+    height: auto;
+
+    margin-top: -120px;
+}
+
+.footer{
+    width: 100%;
+    height: auto;
+}
+
+.contactme p{
+    font-size: 30px;
+    margin-top: 0;padding-top: 0px;
+    line-height: 100px;
+}
+
+.mail{
+    height: auto;
+}
+
+.mail img{
+    width: 15%;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE TABLET******************/
+/*************************************************/
+@media only screen and (max-width: 768px) {
+
+.cabecera h1{
+    font-size: 35px;
+}
+
+.cabecera ul{
+     width: 70%;
+     margin-right: 1%; margin-top: 20px;
+}
+
+.cabecera ul li a{
+    font-size: 12px;
+}
+
+.work p{
+    font-size: 25px;
+}
+
+.texto{
+    margin-left: 40px;
+    margin-top: -20px;
+}
+
+.texto{
+    font-size: 25px;
+    padding-top: 70px;
+}
+
+.gallery {
+  width: 500px;
+  margin-top: -90px;}
+
+.separador {      
+  margin-top: 50px;  margin-left: 40px;    
+}
+
+
+.foto{
+    width:90%;
+    height: 650px;
+    margin-top: -50px; margin-left: 30px;
+}
+
+.descripcion{
+    width:90%;
+    margin-top: -380px;
+}
+
+.descripcion p{ 
+    font-size: 15pt;
+}
+
+.linea{
+  margin-top: 470px; 
+  margin-left: 40px;  
+}
+
+.texto02{
+    width:60%;
+    height: auto;
+    margin-top: -300px; margin-left: -90px;
+}
+
+.texto02 p{
+    font-size: 15pt;
+    padding-top: 0px;
+    margin-top: -40px; 
+}
+
+.fotozine{
+    width:60%;
+    height: auto;
+    margin-top: -300px; margin-right: 40px;
+}
+
+.footer{
+    width: 100%;
+    height: auto;
+}
+
+.contactme p{
+    font-size: 24px;
+    margin-top: 0;padding-top: 0px;
+    line-height: 100px;
+}
+
+.mail{
+    height: auto;
+}
+
+.mail img{
+    width: 20%;
+    margin-top: 3px;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE 480******************/
+/*************************************************/
+@media only screen and (max-width: 480px) {
+
+    .cabecera{ height: auto;}
+
+   .cabecera h1{
+    margin-top: 30px;
+    font-size: 30px;
+}
+
+.cabecera ul{
+    width: 100%;
+    height: auto;
+   display: none;
+   margin-top: 10px;
+}
+
+.cabecera ul li a{
+    color: #ddb0cf;
+    text-decoration: none;
+    border: black solid 3px; border-radius: 20px;
+    padding: 10px;
+    margin-left: 10px;
+    font-size: 12px;
+    font-weight: 900;
+}
+.menu-movil{
+    display: flex;
+   
+}
+.menu-movil:hover ~ .cabecera ul {
+    display: flex;
+
+}
+.menu-movil:hover ~ .cabecera  {
+   height: auto;
+
+}
+
+.cabecera ul{
+     width: 70%;
+     margin-right: 1%; margin-top: 20px;
+}
+
+.work{
+    height: 60px;
+}
+
+.work p{
+    font-size: 15px;
+}
+
+.texto{
+    margin-left: 40px;
+    margin-top: -20px;
+}
+
+.texto{
+    font-size: 15px;
+    padding-top: 50px;
+    margin-left: 20px;
+}
+
+.gallery {
+  width: 400px;
+  margin-top: -150px;}
+
+.separador {      
+  margin-top: 30px;  margin-left: 30px;    
+}
+
+
+.foto{
+    width:90%;
+    height: 650px;
+    margin-top: -50px; margin-left: 0px;
+}
+
+.descripcion{
+    width:550px;
+    margin-right: -120px;
+}
+
+.descripcion p{ 
+    margin-top: -40px;
+    font-size: 12pt;
+}
+
+.linea{
+  margin-top: 350px; 
+  margin-left: 40px;  
+}
+
+.texto02{
+    width:70%;
+    height: auto;
+    margin-top: -430px; margin-left: -110px;
+}
+
+.texto02 p{
+    font-size: 12pt;
+    padding-top: 0px;
+    margin-top: -40px; 
+}
+
+.fotozine{
+    width:60%;
+    height: auto;
+    margin-top: -300px; margin-right: 60px;
+}
+
+.footer{
+    width: 100%;
+    height: auto;
+}
+
+.contactme{
+    height: 80px;
+}
+
+.contactme p{
+    font-size: 15px;
+    margin-top: 0;padding-top: 0px;
+    line-height: 100px;
+}
+
+.mail{
+    height: auto;
+}
+
+.mail p{
+    font-size: 12px;
+    margin-left: -40px;
+}
+
+.mail a{
+    font-size: 12px;
+    margin-left: -40px;
+}
+
+.mail img{
+    width: 30%;
+    margin-top: 5px;
+}
+
+}
+
+
+
+
+
+/*************************************************/
+/***************DISEÑO DE MOVIL******************/
+/*************************************************/
+@media only screen and (max-width: 360px) {
+
+.cabecera{ height: auto;}
+
+.cabecera ul{
+   margin-left: -40px;
+}
+
+.cabecera ul li a{
+    padding: 6px;
+    margin-left: 5px;
+    font-size: 9pt;
+}
+
+.cabecera ul{
+     width: 70%;
+     margin-right: 1%; margin-top: 20px;
+}
+
+.work{
+    height: 60px;
+}
+
+.work p{
+    font-size: 12px;
+}
+
+.texto{
+    margin-left: 40px;
+    margin-top: -25px;
+}
+
+.texto{
+    font-size: 10px;
+    padding-top: 50px;
+    margin-left: 20px;
+}
+
+.gallery {
+  width: 250px;
+  margin-top: -150px;}
+
+  .separador{
+    margin-left: 25px;  
+  }
+
+.foto{
+    height: 650px;
+    margin-top: -60px; margin-left: -10px;
+}
+
+.descripcion{
+    width:450px;
+    margin-right: -130px;
+}
+
+.descripcion p{ 
+    margin-top: -60px;
+    font-size: 10pt;
+}
+
+.linea{
+  margin-top: 320px; 
+  margin-left: 25px;  
+}
+
+.texto02{
+    width:120%; margin-left: -100px;
+}
+
+.texto02 p{
+    font-size: 10pt;
+    margin-top: -60px; 
+}
+
+.fotozine{
+    width:100%;
+    height: auto;
+    margin-top: -220px; margin-right: 65px;
+}
+
+.footer{
+    width: 100%;
+    height: auto;
+}
+
+.contactme{
+    height: 80px;
+}
+
+.contactme p{
+    font-size: 10px;
+    margin-top: 0;padding-top: 0px;
+    line-height: 100px;
+}
+
+.mail{
+    height: auto;
+}
+
+.mail p{
+    font-size: 12px;
+    margin-left: -40px;
+}
+
+.mail a{
+    font-size: 12px;
+    margin-left: -40px;
+}
+
+.mail img{
+    width: 30%;
+    margin-top: 5px;
+}
+}
